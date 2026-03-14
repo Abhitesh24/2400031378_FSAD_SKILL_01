@@ -1,0 +1,71 @@
+1. Initialize Git Repository
+git init
+
+2. Check Repository Status
+git status
+
+3. Add File to Staging Area
+git add filename
+
+Example
+git add main.java
+
+4. Add All Files
+git add .
+
+5. Commit Changes
+git commit -m "commit message"
+
+Example
+git commit -m "Initial commit"
+
+6. View Commit History
+git log
+
+7. Create Branch
+git branch branch_name
+
+Example
+git branch feature-update
+
+8. Switch Branch
+git checkout branch_name
+
+9. Create and Switch Branch
+git checkout -b branch_name
+
+10. Merge Branch
+git merge branch_name
+
+11. Show All Branches
+git branch
+
+12. Add Remote Repository
+git remote add origin repository_url
+
+Example
+git remote add origin https://github.com/username/repository.git
+
+13. Push Code to GitHub
+git push origin main
+
+14. Pull Changes
+git pull origin main
+
+15. Fetch Updates
+git fetch
+
+16. Remove File from Staging
+git reset filename
+
+17. Discard Changes
+git checkout -- filename
+
+18. Delete Branch
+git branch -d branch_name
+
+19. Clone Repository
+git clone repository_url
+
+20. Show Remote Repositories
+git remote -v
